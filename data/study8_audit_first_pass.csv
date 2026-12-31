@@ -1,0 +1,60 @@
+pmid,doi,first_author,year,journal,included,exclusion_reason,evaluation,n_cancers,detected,sensitivity_reported,interval_reported,threshold,source_read,note
+42528422,10.31083/BJHM56311,Yang,2026,"British journal of hospital medicine (London, England : 2005)",yes,,external,,,0.422,no,not reported,abstract only,Number of cancers in the external set not in the abstract
+42506870,10.3390/tomography12070105,Heidarikahkesh,2026,"Tomography (Ann Arbor, Mich.)",yes,,external,69,63,0.91,yes,not reported,full text passages,Lesion detection model; independent in-house test set
+42453878,10.3389/fonc.2026.1828818,Xia,2026,Frontiers in oncology,no,No sensitivity value found,,,,,,,full text passages,
+42494984,10.1093/bjrai/ubag013,Maroncelli,2026,BJR artificial intelligence,yes,,external,27,21,0.78,yes,not reported,full text passages,
+42343059,10.1186/s13244-026-02344-y,Zhang,2026,Insights into imaging,yes,,external,283,246,,no,not reported,full text passages,Detected = 274 recommended biopsies minus 28 benign (combined model)
+42356014,10.3390/jcm15124846,Alshreef,2026,Journal of clinical medicine,yes,,external,10,10,1.0,no,not reported,full text passages,Model called every case malignant (specificity 0)
+42388621,10.3389/fonc.2026.1827050,Zhou,2026,Frontiers in oncology,no,No sensitivity value for the model found,,,,,,,full text passages,
+41723040,10.1016/j.acra.2026.01.045,Su,2026,Academic radiology,no,No sensitivity value in the abstract,,,,,,,abstract only,
+41592419,10.1016/j.ijmedinf.2026.106300,Wang,2026,International journal of medical informatics,yes,,external,161,,,no,not reported,abstract only,External sensitivity not in the abstract
+41840500,10.1186/s12880-026-02289-0,Ünal,2026,BMC medical imaging,no,Axillary lymph nodes,,,,,,,full text passages,
+41595147,10.3390/cancers18020226,Masilamani,2026,Cancers,yes,,cross-validation,17,15,0.88,no,fixed at 0.5 or similar,full text passages,Cancers in the BI-RADS 4 cohort
+42427209,10.1155/bmri/6986321,Woudneh,2026,BioMed research international,yes,,internal,63,58,0.921,no,not reported,full text passages,WDBC data; logistic regression
+42052813,10.1177/15330338261447344,Zhang,2026,Technology in cancer research & treatment,yes,,external,63,60,0.952,yes,not reported,full text passages,
+41820213,10.2174/0115734056403426251205212737,Ismail,2026,Current medical imaging,yes,,internal,25,22,0.889,no,not reported,full text passages,0.889 is not a multiple of 1/25; nearest count used
+41566994,10.14366/usg.25096,Guo,2026,"Ultrasonography (Seoul, Korea)",yes,,internal,56,46,0.821,yes,Youden or accuracy,full text passages,
+41381926,10.1007/s10916-025-02267-z,Kalita,2025,Journal of medical systems,yes,,internal,,,0.9795,no,not reported,abstract only,Cancers in the test set not in the abstract; augmented images
+41353399,10.1186/s40644-025-00972-z,Zhao,2025,Cancer imaging : the official publication of the International Cancer Imaging Society,yes,,external,45,34,0.756,yes,Youden or accuracy,full text passages,Main operating point; a 95% target was also transported (see targets)
+41345985,10.1186/s40644-025-00970-1,Luo,2025,Cancer imaging : the official publication of the International Cancer Imaging Society,yes,,internal,127,102,0.807,yes,not reported,full text passages,"Text gives 127 malignant lesions, a table 116; independent testing set"
+40055291,10.1007/s10278-025-01456-z,Loizidou,2025,Journal of imaging informatics in medicine,yes,,cross-validation,62,58,0.936,no,not reported,full text passages,Regions with future malignancy
+40726171,10.1177/08953996251351624,Saadh,2025,Journal of X-ray science and technology,yes,,internal,,,0.92,no,not reported,abstract only,Cancers in the test set not in the abstract
+41209992,10.7759/cureus.94144,Chetla,2025,Cureus,yes,,locked tool,90,87,0.97,no,category or label output,full text passages,General-purpose language model; benign recall 7%
+41023958,10.1186/s12880-025-01930-8,Matsuda,2025,BMC medical imaging,yes,,internal,28,23,0.821,yes,not reported,full text passages,Ensemble model; new patients
+41007196,10.3390/bioengineering12090952,Fusco,2025,"Bioengineering (Basel, Switzerland)",yes,,cross-validation,113,110,0.97,no,Youden or accuracy,full text passages,
+40121344,10.1007/s00330-025-11467-7,Ju,2025,European radiology,yes,,external,31,31,1.0,yes,category or label output,abstract only,"Rule combining AI class, age and BI-RADS"
+40919156,10.3389/fonc.2025.1621677,Lu,2025,Frontiers in oncology,no,Bone lesions,,,,,,,full text passages,
+40950304,10.62347/SBKU2090,Zhang,2025,American journal of translational research,yes,,internal,,,0.833,no,not reported,abstract only,Cancers in the validation cohort not in the abstract; full text not served
+40740878,10.3389/fonc.2025.1630583,Liu,2025,Frontiers in oncology,yes,,internal,,,0.789,no,not reported,full text passages,Cancers in the 28-patient test set not found in the passages read
+40647630,10.3390/diagnostics15131631,Galati,2025,"Diagnostics (Basel, Switzerland)",yes,,cross-validation,77,30,0.39,yes,fixed at 0.5 or similar,full text passages,
+40554435,10.12968/hmed.2025.0078,Zhi,2025,"British journal of hospital medicine (London, England : 2005)",yes,,internal,,,0.8936,no,not reported,abstract only,Cancers in the test set not in the abstract
+40397242,10.1186/s13244-025-01983-x,Tan,2025,Insights into imaging,yes,,external,1378,1158,0.84,yes,fixed at 0.5 or similar,full text passages,Larger of two testing sets; breasts
+40256461,10.21037/gs-24-187,Li,2025,Gland surgery,yes,,locked tool,62,47,0.758,no,category or label output,full text passages,AI alone
+40128762,10.1186/s12885-025-13960-0,Tian,2025,BMC cancer,yes,,external,7,5,0.714,no,not reported,full text passages,
+40100034,10.17305/bb.2025.12010,Sun,2025,Biomolecules & biomedicine,yes,,internal,,,0.929,no,fixed at 0.5 or similar,full text passages,48 patients in the test set; number with cancer not found
+40242534,10.1016/j.fmre.2023.04.018,Lin,2025,Fundamental research,yes,,internal,225,175,0.7778,no,fixed at 0.5 or similar,full text passages,Breasts
+40022114,10.1186/s13014-025-02605-y,Hu,2025,"Radiation oncology (London, England)",yes,,external,30,29,0.967,no,not reported,full text passages,Main operating point; targets were also transported (see targets)
+39996101,10.1155/tbj/8511049,Wang,2025,The breast journal,yes,,cross-validation,44,25,0.565,no,not reported,full text passages,
+39857996,10.3390/cancers17020214,Yurtseven,2025,Cancers,yes,,internal,21,17,0.8,no,fixed at 0.5 or similar,full text passages,
+39851945,10.3390/curroncol32010029,Hao,2025,"Current oncology (Toronto, Ont.)",yes,,internal,,,0.765,no,not reported,full text passages,Cancers in the 30-nodule validation set not found
+39565222,10.1148/ryai.240206,Iima,2025,Radiology. Artificial intelligence,yes,,internal,,,0.859,no,not reported,abstract only,Cancers in the test set not in the abstract
+43244406,10.4274/ejbh.galenos.2026.2026-6-10,Ünal,2026,European journal of breast health,yes,,locked tool,78,67,0.86,yes,category or label output,full text passages,
+42804814,10.1016/j.ejrad.2026.113267,Brader,2026,European journal of radiology,yes,,external,21,19,,no,category or label output,abstract only,Detected derived from the negative predictive value (97.4%) and 54.7% of 137 benign
+43237938,10.3390/diseases14120447,Shawareb,2026,"Diseases (Basel, Switzerland)",yes,,external,210,181,0.862,yes,Youden or accuracy,full text passages,Images; threshold set for accuracy on a validation set
+43080332,10.3389/fsysb.2026.1921782,Alakhras,2026,Frontiers in systems biology,yes,,cross-validation,31,30,,no,fixed at 0.5 or similar,full text passages,"Tomosynthesis, ResNet-18, original images; counts from the figure description"
+43000994,10.1177/01617346261501087,Zhu,2026,Ultrasonic imaging,yes,,cross-validation,,,0.9075,no,not reported,abstract only,Cancers not in the abstract; no sensitivity given for the independent set
+42997939,10.21037/qims-2025-1-2831,Xie,2026,Quantitative imaging in medicine and surgery,no,No evaluation outside the development data,,,,,,,full text passages,
+43005212,10.3389/fonc.2026.1921082,Li,2026,Frontiers in oncology,yes,,cross-validation,212,204,0.962,yes,Youden or accuracy,full text passages,WDBC data; a 99% target was also nested (see targets)
+43028364,10.3390/diagnostics16213491,Sharma,2026,"Diagnostics (Basel, Switzerland)",yes,,locked tool,32,31,0.969,yes,category or label output,full text passages,
+42926176,10.1016/j.acra.2026.10.003,Sharma,2026,Academic radiology,yes,,internal,,,0.9086,no,not reported,abstract only,Cancers in the test set not in the abstract
+42768489,10.1002/acm2.70800,Yang,2026,Journal of applied clinical medical physics,yes,,internal,18,18,1.0,yes,not reported,full text passages,Temporal test set; several thresholds examined on it
+42431776,10.1016/j.ultrasmedbio.2026.05.021,Liang,2026,Ultrasound in medicine & biology,no,No sensitivity value in the abstract,,,,,,,abstract only,
+42268305,10.1007/s00330-026-12659-5,Dwan,2026,European radiology,yes,,locked tool,5,4,0.8,no,category or label output,abstract only,
+43193902,10.1186/s12880-026-02852-9,Luo,2026,BMC medical imaging,yes,,external,76,66,0.863,no,Youden or accuracy,full text passages,Averaged over repeats; nearest count used
+42743948,10.1088/2057-1976/aea7a5,Nguyen Thi,2026,Biomedical physics & engineering express,no,Three-class averages only,,,,,,,abstract only,
+42745115,10.1007/s10278-026-02295-2,Antu,2026,Journal of imaging informatics in medicine,no,No sensitivity value in the abstract,,,,,,,abstract only,
+42756326,10.3389/fcell.2026.1917987,Nie,2026,Frontiers in cell and developmental biology,yes,,internal,31,25,0.806,no,not reported,full text passages,
+42739248,10.3390/diagnostics16172818,Hatch,2026,"Diagnostics (Basel, Switzerland)",yes,,cross-validation,10,8,0.8,no,fixed at 0.5 or similar,full text passages,
+41674112,10.4274/dir.2026.263222,Teymur,2026,"Diagnostic and interventional radiology (Ankara, Turkey)",yes,,internal,,,0.918,no,not reported,full text passages,Cancers in the test set not found
+42571252,10.1177/11769351261476174,Bamodu,2026,Cancer informatics,no,Sensitivity on the development data only,,,,,,,full text passages,
+42947077,10.1186/s12880-026-02609-4,Yang,2026,BMC medical imaging,yes,,internal,,,0.902,no,not reported,full text passages,Cancers in the 146-patient test set not found; radiomics model

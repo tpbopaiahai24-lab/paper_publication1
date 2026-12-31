@@ -1,0 +1,12 @@
+{
+ "images": 1875,
+ "patients": 1064,
+ "malignant_patients": 342,
+ "birads4": {
+  "sens": 0.935672514619883,
+  "spec": 0.7770083102493075,
+  "detected": 320,
+  "spared": 561
+ },
+ "patients_two_images": 811
+}

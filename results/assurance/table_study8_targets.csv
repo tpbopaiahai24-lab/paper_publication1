@@ -1,0 +1,11 @@
+pmid,first_author,target,scores_used,test_set,n_cancers,detected,sensitivity_reported,sens,lower95,reached
+43237938,Shawareb,0.9,validation set,internal test,88,68,0.773,0.7727272727272727,0.6871329440217151,False
+43237938,Shawareb,0.95,validation set,internal test,88,77,0.875,0.875,0.8015863520110299,False
+41353399,Zhao,0.95,training,external,45,42,0.933,0.9333333333333333,0.8366116189004775,False
+40022114,Hu,0.9,training,second hospital,94,66,0.702,0.7021276595744681,0.6150968250609018,False
+40022114,Hu,0.95,training,second hospital,94,88,0.936,0.9361702127659575,0.8779073219461258,False
+40022114,Hu,0.98,training,second hospital,94,91,0.968,0.9680851063829787,0.9195793552339093,False
+40022114,Hu,0.9,training,third hospital,30,24,0.8,0.8,0.6429908854383468,False
+40022114,Hu,0.95,training,third hospital,30,27,0.9,0.9,0.761402142706749,False
+40022114,Hu,0.98,training,third hospital,30,30,1.0,1.0,0.9049661471446958,True
+43005212,Li,0.99,inner out-of-fold,outer folds,212,210,0.991,0.9905660377358491,0.9706023124712244,True

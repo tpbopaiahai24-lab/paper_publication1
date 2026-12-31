@@ -1,0 +1,11 @@
+pmid,first_author,target,scores_used,test_set,n_cancers,detected,sensitivity_reported
+43237938,Shawareb,0.9,validation set,internal test,88,68,0.773
+43237938,Shawareb,0.95,validation set,internal test,88,77,0.875
+41353399,Zhao,0.95,training,external,45,42,0.933
+40022114,Hu,0.9,training,second hospital,94,66,0.702
+40022114,Hu,0.95,training,second hospital,94,88,0.936
+40022114,Hu,0.98,training,second hospital,94,91,0.968
+40022114,Hu,0.9,training,third hospital,30,24,0.8
+40022114,Hu,0.95,training,third hospital,30,27,0.9
+40022114,Hu,0.98,training,third hospital,30,30,1.0
+43005212,Li,0.99,inner out-of-fold,outer folds,212,210,0.991

@@ -1,0 +1,43 @@
+{
+ "included": 50,
+ "full_text": 38,
+ "n_reported": 45,
+ "n_reported_fulltext": 36,
+ "n_ge59": 20,
+ "n_median": 47.0,
+ "n_q1": 27.0,
+ "n_q3": 78.0,
+ "second_pass": {
+  "counts stated in the text": 15,
+  "nearest whole number to the reported sensitivity": 13,
+  "rebuilt from percentages": 10,
+  "confirmed: only these counts fit": 5,
+  "not recoverable": 5,
+  "percentages do not fit the stated counts": 2
+ },
+ "interval": 15,
+ "threshold": {
+  "not reported": 29,
+  "fixed at 0.5 or similar": 8,
+  "category or label output": 7,
+  "Youden or accuracy": 6
+ },
+ "evaluation": {
+  "internal": 21,
+  "external": 15,
+  "cross-validation": 9,
+  "locked tool": 5
+ },
+ "threshold_fulltext": {
+  "not reported": 20,
+  "fixed at 0.5 or similar": 8,
+  "Youden or accuracy": 6,
+  "category or label output": 4
+ },
+ "computable": 45,
+ "claims90": 17,
+ "claims90_reported": 22,
+ "claims90_supported": 3,
+ "gap_median": 0.10548048944813782,
+ "claims90_lower_median": 0.8559096086816552
+}

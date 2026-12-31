@@ -1,0 +1,2 @@
+breast[Title] AND ("deep learning"[Title/Abstract] OR "machine learning"[Title/Abstract] OR "artificial intelligence"[Title/Abstract] OR radiomics[Title/Abstract]) AND sensitivity[Title/Abstract] AND malignant[Title/Abstract] AND benign[Title/Abstract] AND (validation[Title/Abstract] OR test[Title/Abstract]) AND English[Language] NOT review[Publication Type]
+Publication date 2025/01/01 to 2026/12/30. 59 records.

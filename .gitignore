@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.venv-*/
+.streamlit/secrets.toml
+results/deep_learning/
+results_quick/
+
+# Local histopathology model artifacts and evaluation outputs
+results/histopathology/

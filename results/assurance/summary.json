@@ -1,0 +1,538 @@
+{
+ "min_positives": {
+  "0.9": {
+   "0.8": [
+    16,
+    29,
+    42,
+    54,
+    66,
+    78
+   ],
+   "0.9": [
+    22,
+    38,
+    52,
+    65,
+    78,
+    91
+   ],
+   "0.95": [
+    29,
+    46,
+    61,
+    76,
+    89,
+    103
+   ]
+  },
+  "0.95": {
+   "0.8": [
+    32,
+    59,
+    85,
+    110,
+    134,
+    157
+   ],
+   "0.9": [
+    45,
+    77,
+    105,
+    132,
+    158,
+    184
+   ],
+   "0.95": [
+    59,
+    93,
+    124,
+    153,
+    181,
+    208
+   ]
+  },
+  "0.98": {
+   "0.8": [
+    80,
+    149,
+    213,
+    275,
+    335,
+    394
+   ],
+   "0.9": [
+    114,
+    194,
+    265,
+    333,
+    398,
+    462
+   ],
+   "0.95": [
+    149,
+    236,
+    313,
+    386,
+    456,
+    523
+   ]
+  },
+  "0.99": {
+   "0.8": [
+    161,
+    299,
+    427,
+    551,
+    671,
+    790
+   ],
+   "0.9": [
+    230,
+    388,
+    531,
+    667,
+    798,
+    926
+   ],
+   "0.95": [
+    299,
+    473,
+    628,
+    773,
+    913,
+    1049
+   ]
+  }
+ },
+ "theory_fail_range": {
+  "empirical": {
+   "0.9": [
+    0.43496003278274,
+    0.6769268051894661,
+    0.5100177356369087
+   ],
+   "0.95": [
+    0.41294764990448674,
+    0.7358395249438496,
+    0.5132939400455863
+   ],
+   "0.98": [
+    0.37160171437460887,
+    0.7357713944617259,
+    0.5191244770111128
+   ]
+  },
+  "conformal": {
+   "0.9": [
+    0.2151540269112483,
+    0.4920698111380307,
+    0.4613300573545056
+   ],
+   "0.95": [
+    0.14239574134637467,
+    0.4877193299142867,
+    0.4425665227829764
+   ],
+   "0.98": [
+    0.13808783412614845,
+    0.47960598254736175,
+    0.41146783733418985
+   ]
+  }
+ },
+ "study1_splits": 200,
+ "same_k_empirical_conformal": [
+  {
+   "dataset": "mammographic",
+   "source": "cross-fitted",
+   "target": 0.9,
+   "e": 0.0
+  },
+  {
+   "dataset": "mammographic",
+   "source": "cross-fitted",
+   "target": 0.95,
+   "e": 0.0
+  },
+  {
+   "dataset": "mammographic",
+   "source": "cross-fitted",
+   "target": 0.98,
+   "e": 0.0
+  },
+  {
+   "dataset": "mammographic",
+   "source": "resubstitution",
+   "target": 0.9,
+   "e": 0.0
+  },
+  {
+   "dataset": "mammographic",
+   "source": "resubstitution",
+   "target": 0.95,
+   "e": 0.0
+  },
+  {
+   "dataset": "mammographic",
+   "source": "resubstitution",
+   "target": 0.98,
+   "e": 0.0
+  },
+  {
+   "dataset": "mammographic",
+   "source": "split",
+   "target": 0.9,
+   "e": 0.0
+  },
+  {
+   "dataset": "mammographic",
+   "source": "split",
+   "target": 0.95,
+   "e": 0.0
+  },
+  {
+   "dataset": "mammographic",
+   "source": "split",
+   "target": 0.98,
+   "e": 0.0
+  },
+  {
+   "dataset": "original",
+   "source": "cross-fitted",
+   "target": 0.9,
+   "e": 0.0
+  },
+  {
+   "dataset": "original",
+   "source": "cross-fitted",
+   "target": 0.95,
+   "e": 0.0
+  },
+  {
+   "dataset": "original",
+   "source": "cross-fitted",
+   "target": 0.98,
+   "e": 0.0
+  },
+  {
+   "dataset": "original",
+   "source": "resubstitution",
+   "target": 0.9,
+   "e": 0.0
+  },
+  {
+   "dataset": "original",
+   "source": "resubstitution",
+   "target": 0.95,
+   "e": 0.0
+  },
+  {
+   "dataset": "original",
+   "source": "resubstitution",
+   "target": 0.98,
+   "e": 0.0
+  },
+  {
+   "dataset": "original",
+   "source": "split",
+   "target": 0.9,
+   "e": 0.0
+  },
+  {
+   "dataset": "original",
+   "source": "split",
+   "target": 0.95,
+   "e": 0.0
+  },
+  {
+   "dataset": "original",
+   "source": "split",
+   "target": 0.98,
+   "e": 0.0
+  },
+  {
+   "dataset": "wdbc",
+   "source": "cross-fitted",
+   "target": 0.9,
+   "e": 1.0
+  },
+  {
+   "dataset": "wdbc",
+   "source": "cross-fitted",
+   "target": 0.95,
+   "e": 1.0
+  },
+  {
+   "dataset": "wdbc",
+   "source": "cross-fitted",
+   "target": 0.98,
+   "e": 0.0
+  },
+  {
+   "dataset": "wdbc",
+   "source": "resubstitution",
+   "target": 0.9,
+   "e": 1.0
+  },
+  {
+   "dataset": "wdbc",
+   "source": "resubstitution",
+   "target": 0.95,
+   "e": 1.0
+  },
+  {
+   "dataset": "wdbc",
+   "source": "resubstitution",
+   "target": 0.98,
+   "e": 0.0
+  },
+  {
+   "dataset": "wdbc",
+   "source": "split",
+   "target": 0.9,
+   "e": 0.0
+  },
+  {
+   "dataset": "wdbc",
+   "source": "split",
+   "target": 0.95,
+   "e": 0.0
+  },
+  {
+   "dataset": "wdbc",
+   "source": "split",
+   "target": 0.98,
+   "e": 0.0
+  }
+ ],
+ "spec_cost_assured": [
+  {
+   "dataset": "mammographic",
+   "target": 0.9,
+   "mean": 0.11503115264797507,
+   "std": 0.0766560229474343
+  },
+  {
+   "dataset": "mammographic",
+   "target": 0.95,
+   "mean": 0.149493769470405,
+   "std": 0.0948225610015388
+  },
+  {
+   "dataset": "mammographic",
+   "target": 0.98,
+   "mean": 0.13690031152647975,
+   "std": 0.11509098498603601
+  },
+  {
+   "dataset": "original",
+   "target": 0.9,
+   "mean": 0.006473239257564198,
+   "std": 0.007520035842948487
+  },
+  {
+   "dataset": "original",
+   "target": 0.95,
+   "mean": 0.0124440630561912,
+   "std": 0.02990786927771273
+  },
+  {
+   "dataset": "original",
+   "target": 0.98,
+   "mean": 0.25369800406814136,
+   "std": 0.34492501110097074
+  },
+  {
+   "dataset": "wdbc",
+   "target": 0.9,
+   "mean": 0.013333333333333332,
+   "std": 0.01594763824652886
+  },
+  {
+   "dataset": "wdbc",
+   "target": 0.95,
+   "mean": 0.08327777777777778,
+   "std": 0.06581951010060585
+  },
+  {
+   "dataset": "wdbc",
+   "target": 0.98,
+   "mean": 0.5282407407407408,
+   "std": 0.2768973010137704
+  }
+ ],
+ "variance": {
+  "wdbc": {
+   "sens": {
+    "model": 0.07966390366631365,
+    "rule": 0.06581955142428504,
+    "source": 0.326968239703398,
+    "rep": 0.1513112761694312,
+    "threshold procedure (rule x source)": 0.4008518443896126
+   },
+   "spec": {
+    "model": 0.035589411438385926,
+    "rule": 0.18194967049586847,
+    "source": 0.16161653500501744,
+    "rep": 0.04051402622154492,
+    "threshold procedure (rule x source)": 0.5033508059799577
+   }
+  },
+  "original": {
+   "sens": {
+    "model": 0.1056554663581429,
+    "rule": 0.049807611575713874,
+    "source": 0.33420604329615694,
+    "rep": 0.13153927990676761,
+    "threshold procedure (rule x source)": 0.38584933142706884
+   },
+   "spec": {
+    "model": 0.032914376026072445,
+    "rule": 0.04538957593802301,
+    "source": 0.05458194591859962,
+    "rep": 0.037155949769595735,
+    "threshold procedure (rule x source)": 0.159938704570167
+   }
+  },
+  "mammographic": {
+   "sens": {
+    "model": 0.14539348854707412,
+    "rule": 0.07866833346855452,
+    "source": 0.21770351133882274,
+    "rep": 0.12553558904037562,
+    "threshold procedure (rule x source)": 0.30206075316128506
+   },
+   "spec": {
+    "model": 0.14191109260179718,
+    "rule": 0.21686980278975732,
+    "source": 0.2803314143671154,
+    "rep": 0.06254809432171675,
+    "threshold procedure (rule x source)": 0.5239942477009225
+   }
+  }
+ },
+ "ranges": {
+  "mammographic": {
+   "model_spec_range_crossfit_assured": 0.23172897196261685,
+   "rule_sens_range_crossfit": 0.01980198019801982,
+   "model_sens_range_crossfit_assured": 0.013168316831683402
+  },
+  "original": {
+   "model_spec_range_crossfit_assured": 0.01865903890160192,
+   "rule_sens_range_crossfit": 0.0275027322404372,
+   "model_sens_range_crossfit_assured": 0.007913934426229563
+  },
+  "wdbc": {
+   "model_spec_range_crossfit_assured": 0.0912222222222222,
+   "rule_sens_range_crossfit": 0.022295597484276675,
+   "model_sens_range_crossfit_assured": 0.008207547169811202
+  }
+ },
+ "sim_auc": [
+  {
+   "dataset": "mammographic",
+   "model": "LR",
+   "30": 0.8744,
+   "60": 0.8807,
+   "150": 0.8847,
+   "300": 0.8863,
+   "600": 0.8869,
+   "1200": 0.8873
+  },
+  {
+   "dataset": "mammographic",
+   "model": "RF",
+   "30": 0.8523,
+   "60": 0.8558,
+   "150": 0.8604,
+   "300": 0.8633,
+   "600": 0.867,
+   "1200": 0.8718
+  },
+  {
+   "dataset": "mammographic",
+   "model": "SVM-RBF",
+   "30": 0.8349,
+   "60": 0.8454,
+   "150": 0.8575,
+   "300": 0.8628,
+   "600": 0.8666,
+   "1200": 0.8694
+  },
+  {
+   "dataset": "original",
+   "model": "LR",
+   "30": 0.9983,
+   "60": 0.9984,
+   "150": 0.9985,
+   "300": 0.9986,
+   "600": 0.9987,
+   "1200": 0.9987
+  },
+  {
+   "dataset": "original",
+   "model": "RF",
+   "30": 0.9972,
+   "60": 0.9979,
+   "150": 0.9984,
+   "300": 0.9985,
+   "600": 0.9987,
+   "1200": 0.9987
+  },
+  {
+   "dataset": "original",
+   "model": "SVM-RBF",
+   "30": 0.9954,
+   "60": 0.996,
+   "150": 0.9967,
+   "300": 0.9971,
+   "600": 0.9975,
+   "1200": 0.9976
+  },
+  {
+   "dataset": "wdbc",
+   "model": "LR",
+   "30": 0.9888,
+   "60": 0.9916,
+   "150": 0.9933,
+   "300": 0.9942,
+   "600": 0.9948,
+   "1200": 0.9951
+  },
+  {
+   "dataset": "wdbc",
+   "model": "RF",
+   "30": 0.9861,
+   "60": 0.9889,
+   "150": 0.9918,
+   "300": 0.9938,
+   "600": 0.9953,
+   "1200": 0.9966
+  },
+  {
+   "dataset": "wdbc",
+   "model": "SVM-RBF",
+   "30": 0.9832,
+   "60": 0.9879,
+   "150": 0.9917,
+   "300": 0.9941,
+   "600": 0.9958,
+   "1200": 0.997
+  }
+ ],
+ "birads": {
+  ">=3": {
+   "sens": 0.9925558312655087,
+   "spec": 0.02107728337236534
+  },
+  ">=4": {
+   "sens": 0.9826302729528535,
+   "spec": 0.06791569086651054
+  },
+  ">=5": {
+   "sens": 0.7270471464019851,
+   "spec": 0.9227166276346604
+  }
+ }
+}
