@@ -52,7 +52,7 @@ stored raw results, so you can run them without repeating the experiments. Exact
 | `experiments/` | one script per study, analysis and figures |
 | `results/assurance/` | raw results, tables, `summary.json`, figures |
 | `PROTOCOL.md` | plan in three parts, each written before its experiments, with deviations |
-| `data/study8_audit.csv` | 59 audited PubMed records, one row each, with notes. Extracted by a language model; to be checked by the authors |
+| `data/study8_audit.csv` | 59 audited PubMed records, one row each, with notes. Extracted by a language model; to be checked by the author |
 | `data/study8_targets.csv` | published thresholds set for a target sensitivity and tested in other patients |
 | `data/cbis_ddsm/` | reader descriptors and pathology of 1,005 mass and 1,045 calcification lesions (CBIS-DDSM), without image paths |
 | `data/busbra_features.npz` | 14 lesion measurements and 2,048 network outputs for each of 1,875 ultrasound images (BUS-BRA), with the dataset's own table |
@@ -79,7 +79,7 @@ CMMD and the hospital template have not been run on real data yet. Optional pack
 
 ## Manuscript and audit
 The manuscript is not in this repository, because it has not been published yet. `experiments/figures_ieee.py` draws its four figures as vector files.
-`data/study8_check_sheet.csv` lists, for each audited article, the numbers taken from it and where they stand, with empty columns for readers who check them by hand.
+`data/study8_check_sheet.csv` lists, for each audited article, the numbers taken from it and where they stand, with empty columns for the check by hand.
 `data/study8_audit_first_pass.csv`, `data/study8_audit_second_pass.csv` and `data/study8_audit_third_pass.csv` are the earlier extractions, kept so that every change can be traced.
 A large language model (Claude, Anthropic) wrote most of the code and extracted the audit data.
 

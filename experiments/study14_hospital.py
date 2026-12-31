@@ -1,4 +1,4 @@
-"""Study 14 (for data from the authors' own hospital). Fill data_kit/hospital_template.csv: one row per patient, no names or hospital numbers.
+"""Study 14 (for data from your own hospital). Fill data_kit/hospital_template.csv: one row per patient, no names or hospital numbers.
 birads 1-6; shape 1 round, 2 oval, 3 lobular, 4 irregular; margin 1 circumscribed, 2 microlobulated, 3 obscured, 4 ill-defined, 5 spiculated;
 density of the mass 1 high, 2 iso, 3 low, 4 fat-containing; malignant 1 or 0 from pathology. Leave unknown cells empty.
 Usage: python experiments/study14_hospital.py my_hospital.csv"""
