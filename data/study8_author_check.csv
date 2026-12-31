@@ -1,0 +1,64 @@
+pmid,study,group,quantity,extracted_value,author_first_entry,author_final_entry,study_agreed_at_first_entry,study_agreed_after_correction,checked_on
+40121344,Ju 2025,reports 90% or more,Malignancies in the external validation cohort,31,31,31,yes,yes,2026-12-31
+40121344,Ju 2025,reports 90% or more,Sensitivity of the AI strategy there (%),100,100,100,yes,yes,2026-12-31
+41209992,Chetla 2025,reports 90% or more,Support (number of malignant cases),90,90,90,yes,yes,2026-12-31
+41209992,Chetla 2025,reports 90% or more,"Recall for malignant (0 to 1, or %)",97,97%,97%,yes,yes,2026-12-31
+41209992,Chetla 2025,reports 90% or more,Malignant cases correctly identified (Figure 2 caption),87,87,87,yes,yes,2026-12-31
+43005212,Li 2026,reports 90% or more,Malignant samples identified,204,204,204,yes,yes,2026-12-31
+43005212,Li 2026,reports 90% or more,Out of how many malignant samples,212,212,212,yes,yes,2026-12-31
+42506870,Heidarikahkesh 2026,reports 90% or more,Malignant cases detected,63,63 (GBCA) / 58 (vCE),63 (GBCA) / 58 (vCE),yes,yes,2026-12-31
+42506870,Heidarikahkesh 2026,reports 90% or more,Out of how many malignant cases,69,69,69,yes,yes,2026-12-31
+42453878,Xia 2026,reports 90% or more,Malignant lesions in the study,51,51,51,yes,yes,2026-12-31
+42453878,Xia 2026,reports 90% or more,"SEN in the validation set (0 to 1, or %)",91.9,0.919 (91.9%),0.919 (91.9%),yes,yes,2026-12-31
+42356014,Alshreef 2026,reports 90% or more,Malignant cases among the 25,10,25: 10,10,no,yes,2026-12-31
+42356014,Alshreef 2026,reports 90% or more,"Sensitivity (0 to 1, or %)",100,100,100,no,yes,2026-12-31
+42427209,Woudneh 2026,reports 90% or more,Logistic regression sensitivity (%),92.1,92.1%,92.1%,yes,yes,2026-12-31
+42427209,Woudneh 2026,reports 90% or more,Random forest: malignant cases correctly identified,58,58,58,yes,yes,2026-12-31
+42427209,Woudneh 2026,reports 90% or more,Random forest: false negatives,5,5,5,yes,yes,2026-12-31
+42052813,Zhang 2026,reports 90% or more,Support (malignant patients),63,61 (internal test set) / 63 (external dataset).,63,no,yes,2026-12-31
+42052813,Zhang 2026,reports 90% or more,"Recall (0 to 1, or %)",95.2,0.967 (96.7%) internal / 0.952 (95.2%) external.,0.952 (95.2%),no,yes,2026-12-31
+40055291,Loizidou 2025,reports 90% or more,Malignant regions found,58,58,58,yes,yes,2026-12-31
+40055291,Loizidou 2025,reports 90% or more,Out of,62,62,62,yes,yes,2026-12-31
+41007196,Fusco 2025,reports 90% or more,"Accuracy (0 to 1, or %)",91.1,0.911 (91.1%),0.911 (91.1%),yes,yes,2026-12-31
+41007196,Fusco 2025,reports 90% or more,"Sensitivity (0 to 1, or %)",97.0,0.970 (97.0%),0.970 (97.0%),yes,yes,2026-12-31
+41007196,Fusco 2025,reports 90% or more,"Specificity (0 to 1, or %)",75.0,0.750 (75.0%),0.750 (75.0%),yes,yes,2026-12-31
+40022114,Hu 2025,reports 90% or more,Malignant lesions in the external cohort,30,30,30,yes,yes,2026-12-31
+40022114,Hu 2025,reports 90% or more,"Comb2 sensitivity, external test (0 to 1, or %)",96.7,0.967 (96.7%),0.967 (96.7%),yes,yes,2026-12-31
+42804814,Brader 2026,reports 90% or more,Malignant cases,21,21,21,no,yes,2026-12-31
+42804814,Brader 2026,reports 90% or more,Benign cases,137,137,137,no,yes,2026-12-31
+42804814,Brader 2026,reports 90% or more,Benign examinations identified as low-risk (%),54.7,154.7%,54.7%,no,yes,2026-12-31
+42804814,Brader 2026,reports 90% or more,Negative predictive value (%),97.4,97.4%,97.4%,no,yes,2026-12-31
+43080332,Alakhras 2026,reports 90% or more,Malignant images (caption),31,31,31,yes,yes,2026-12-31
+43080332,Alakhras 2026,reports 90% or more,"Malignant images classified correctly, DBT matrix",30,30,30,yes,yes,2026-12-31
+43028364,Sharma 2026,reports 90% or more,Patients with cancer,32,32,32,yes,yes,2026-12-31
+43028364,Sharma 2026,reports 90% or more,KOIOS AI sensitivity (%),96.9,96.9,96.9,yes,yes,2026-12-31
+42926176,Sharma 2026,reports 90% or more,Test accuracy (%),95.79,95.79%,95.79%,yes,yes,2026-12-31
+42926176,Sharma 2026,reports 90% or more,Sensitivity for benign (%),98.51,98.51%,98.51%,yes,yes,2026-12-31
+42926176,Sharma 2026,reports 90% or more,Sensitivity for malignant (%),90.86,90.86%,90.86%,yes,yes,2026-12-31
+42768489,Yang 2026,reports 90% or more,Malignant nodules detected,18,18,18,yes,yes,2026-12-31
+42768489,Yang 2026,reports 90% or more,Out of,18,18,18,yes,yes,2026-12-31
+42947077,Yang 2026,reports 90% or more,"Accuracy (0 to 1, or %)",82.9,0.829 (82.9%),0.829 (82.9%),yes,yes,2026-12-31
+42947077,Yang 2026,reports 90% or more,"Sensitivity (0 to 1, or %)",90.2,0.902 (90.2%),0.902 (90.2%),yes,yes,2026-12-31
+42947077,Yang 2026,reports 90% or more,"Specificity (0 to 1, or %)",77.6,0.776 (77.6%),0.776 (77.6%),yes,yes,2026-12-31
+41381926,Kalita 2025,"reports 90% or more, no usable count",Best sensitivity (%),97.95,97,: 97.95%,no,yes,2026-12-31
+40726171,Saadh 2025,"reports 90% or more, no usable count",Sensitivity of the stacking ensemble (%),92,92,92,yes,yes,2026-12-31
+40100034,Sun 2025,"reports 90% or more, no usable count","Sensitivity (0 to 1, or %)",92.9,0.945 (94.5%),0.929 (92.9%),no,yes,2026-12-31
+43000994,Zhu 2026,"reports 90% or more, no usable count","Sensitivity in cross-validation (0 to 1, or %)",90.75,0.9075 (90.75%),0.9075 (90.75%),yes,yes,2026-12-31
+41674112,Teymur 2026,"reports 90% or more, no usable count",Sensitivity (%),91.83,97.95%,91.83%,no,yes,2026-12-31
+43193902,Luo 2026,random sample of the other studies with counts,Malignant cases in the external test cohort,76,76,76,yes,yes,2026-12-31
+43193902,Luo 2026,random sample of the other studies with counts,"LR sensitivity (0 to 1, or %)",86.3,0.863 (86.3%),0.863 (86.3%),yes,yes,2026-12-31
+40554435,Zhi 2025,random sample of the other studies with counts,AI sensitivity (%),89.36,89.36%,89.36%,yes,yes,2026-12-31
+40554435,Zhi 2025,random sample of the other studies with counts,AI specificity (%),92.52,92.52%,92.52%,yes,yes,2026-12-31
+40554435,Zhi 2025,random sample of the other studies with counts,AI accuracy (%),91.56,91.56%,91.56%,yes,yes,2026-12-31
+43237938,Shawareb 2026,random sample of the other studies with counts,Malignant images in BUSI,210,210,210,yes,yes,2026-12-31
+43237938,Shawareb 2026,random sample of the other studies with counts,"Sensitivity on BUSI (0 to 1, or %)",86.2,0.862 (86.2%),0.862 (86.2%),yes,yes,2026-12-31
+42739248,Hatch 2026,random sample of the other studies with counts,Malignant lesions,10,10,10,yes,yes,2026-12-31
+42739248,Hatch 2026,random sample of the other studies with counts,"Sensitivity (0 to 1, or %)",80,0.80 (80%),0.80 (80%),yes,yes,2026-12-31
+42494984,Maroncelli 2026,random sample of the other studies with counts,Malignant lesions from Center 2,27,2: 27,27,no,yes,2026-12-31
+42494984,Maroncelli 2026,random sample of the other studies with counts,Sensitivity in external testing (%),78,78% (0.78),78% (0.78),no,yes,2026-12-31
+39565222,Iima 2025,random sample of the other studies with counts,Sensitivity of the small 2D CNN (%),85.9,not found,85.9% (0.859),no,yes,2026-12-31
+39565222,Iima 2025,random sample of the other studies with counts,Specificity of the small 2D CNN (%),81.4,85.9% (0.859),81.4%,no,yes,2026-12-31
+41353399,Zhao 2025,random sample of the other studies with counts,Malignant lesions in the Shanghai cohort,45,45,45,yes,yes,2026-12-31
+41353399,Zhao 2025,random sample of the other studies with counts,"Nomogram sensitivity, test set (0 to 1, or %)",75.6,(75.6%),(75.6%),yes,yes,2026-12-31
+43244406,Ünal 2026,random sample of the other studies with counts,Malignant lesions found by S-Detect,67,67,67,yes,yes,2026-12-31
+43244406,Ünal 2026,random sample of the other studies with counts,Out of,78,78 malignant lesions,78 malignant lesions,yes,yes,2026-12-31
